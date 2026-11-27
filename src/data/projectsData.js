@@ -1,13 +1,11 @@
 import StudentHub from '../assets/Project_PNG/Student Hub.jpeg';
-import ChargeNET from '../assets/Project_PNG/tp1.jpg';
-import MindMeister from '../assets/Project_PNG/tp2.jpg';
-import TechBridge from '../assets/Project_PNG/tp3.jpg';
-// මෙතන ඔබගේ ෆෝල්ඩරයේ තියෙන නම හරියටම දාන්න (Other_Buddys.jpg)
+import ChargeNET from '../assets/Project_PNG/ChargeNET.jpg';
+import MindMeister from '../assets/Project_PNG/MindMeister.jpg';
+import TechBridge from '../assets/Project_PNG/TechBridge.jpg';
 import OtherBuddy from '../assets/Project_PNG/Other_Buddys.jpg'; 
-// මෙතන ඔබගේ ෆෝල්ඩරයේ තියෙන නම හරියටම දාන්න (e_Pharmacy01.jpg)
 import Pharmacy from '../assets/Project_PNG/e_Pharmacy01.jpg'; 
 
-// අලුතින් එකතු කරන ලද පින්තූර (ඔබ මේවා ෆෝල්ඩරයට දාලා නම් වෙනස් කරගන්න)
+// අලුතින් එකතු කරන ලද පින්තූර (ඔබ ෆෝල්ඩරයට දාලා තියෙන නම් වලට හරියටම ගැලපුවා)
 import LibraryApp from '../assets/Project_PNG/LibraryApp.jpg'; 
 import HtmlGuide from '../assets/Project_PNG/HtmlGuide.jpg';
 import TaskFlow from '../assets/Project_PNG/TaskFlow.jpg';
