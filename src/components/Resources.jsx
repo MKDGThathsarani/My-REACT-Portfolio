@@ -103,7 +103,7 @@ const Resources = () => {
               <div className="download-content">
                 <h3>Curriculum Vitae</h3>
                 <p>Complete professional resume with education, experience, and skills</p>
-                <a href="/My%20CV%202026.pdf" download className="btn-primary download-btn">
+                <a href="/Githmi%20Thathsarani.pdf" download className="btn-primary download-btn">
                   <i className="fas fa-download"></i> Download CV
                 </a>
               </div>

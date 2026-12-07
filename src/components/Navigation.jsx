@@ -67,7 +67,7 @@ const Navigation = ({ toggleTheme, theme }) => {
             </button>
           </li>
           <li>
-            <a href="/My%20CV%202026.pdf" download className="btn-download">
+            <a href="/Githmi%20Thathsarani.pdf" download className="btn-download">
               RESUME <i className="fas fa-download"></i>
             </a>
           </li>

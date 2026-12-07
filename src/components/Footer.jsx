@@ -27,7 +27,7 @@ const Footer = () => {
           <div className="footer-links">
             <h4>Resources</h4>
             <ul>
-              <li><a href="/My%20CV%202026.pdf" download>Download CV</a></li>
+              <li><a href="/Githmi%20Thathsarani.pdf" download>Download CV</a></li>
               <li><a href="#resources">Certifications</a></li>
               <li><a href="#resources">Blog</a></li>
               <li><a href="#resources">Publications</a></li>
