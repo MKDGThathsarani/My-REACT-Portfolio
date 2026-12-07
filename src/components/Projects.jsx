@@ -5,11 +5,23 @@ const Projects = () => {
   const [filter, setFilter] = useState('all');
   const [selectedProject, setSelectedProject] = useState(null);
 
-  const filters = ['all', 'health', 'tech', 'edu', 'web'];
+  // Filter categories - CV eke thiyena categories walata match wenna
+  const filters = [
+    { key: 'all', label: 'All' },
+    { key: 'featured', label: '⭐ Featured' },
+    { key: 'web', label: 'Web' },
+    { key: 'tech', label: 'Desktop/Mobile' },
+    { key: 'health', label: 'Health' },
+    { key: 'edu', label: 'Education' }
+  ];
 
-  const filteredProjects = filter === 'all' 
-    ? projectsData 
-    : projectsData.filter(p => p.category.includes(filter));
+  const getFilteredProjects = () => {
+    if (filter === 'all') return projectsData;
+    if (filter === 'featured') return projectsData.filter(p => p.featured);
+    return projectsData.filter(p => p.category.includes(filter));
+  };
+
+  const filteredProjects = getFilteredProjects();
 
   const openModal = (project) => {
     setSelectedProject(project);
@@ -27,25 +39,27 @@ const Projects = () => {
         <div className="section-container">
           <div className="section-header">
             <h2 className="section-title">My <span>Projects</span></h2>
-            <p className="section-subtitle">Building practical solutions that make a meaningful impact</p>
+            <p className="section-subtitle">
+              {projectsData.length} projects built — from full-stack web apps to AI-powered mobile solutions
+            </p>
           </div>
 
           <div className="project-filters">
             {filters.map(f => (
-              <button 
-                key={f}
-                className={`filter-btn ${filter === f ? 'active' : ''}`}
-                onClick={() => setFilter(f)}
+              <button
+                key={f.key}
+                className={`filter-btn ${filter === f.key ? 'active' : ''}`}
+                onClick={() => setFilter(f.key)}
               >
-                {f === 'all' ? 'All' : f.charAt(0).toUpperCase() + f.slice(1)}
+                {f.label}
               </button>
             ))}
           </div>
 
           <div className="projects-grid">
             {filteredProjects.map(project => (
-              <div 
-                className={`project-card ${project.featured ? 'featured' : ''}`} 
+              <div
+                className={`project-card ${project.featured ? 'featured' : ''}`}
                 key={project.id}
                 onClick={() => openModal(project)}
               >
@@ -87,11 +101,11 @@ const Projects = () => {
               ))}
             </div>
             <div style={{ marginTop: '20px' }}>
-              <a 
-                href="https://github.com/MKDGThathsarani?tab=repositories" 
-                target="_blank" 
+              <a
+                href="https://github.com/MKDGThathsarani?tab=repositories"
+                target="_blank"
                 rel="noopener noreferrer"
-                className="btn-primary" 
+                className="btn-primary"
                 style={{ display: 'inline-block' }}
               >
                 View on GitHub

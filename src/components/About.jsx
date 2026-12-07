@@ -39,7 +39,7 @@ const About = () => {
       <div className="section-container">
         <div className="section-header">
           <h2 className="section-title">About <span>Me</span></h2>
-          <p className="section-subtitle">Passionate about building smarter, more organized systems</p>
+          <p className="section-subtitle">Final-year HICT undergraduate & aspiring full stack developer</p>
         </div>
 
         <div className="about-wrapper">
@@ -59,7 +59,7 @@ const About = () => {
                 </div>
                 <div className="quick-item">
                   <i className="fas fa-graduation-cap"></i>
-                  <span>Year 3 - BHSc HICT</span>
+                  <span>Final Year - BHSc HICT</span>
                 </div>
                 <div className="quick-item">
                   <i className="fas fa-envelope"></i>
@@ -71,12 +71,12 @@ const About = () => {
 
           <div className="about-right">
             <div className="about-intro">
-              <h3>Information Systems Designer & Developer</h3>
+              <h3>Full Stack Developer & Health IT Professional</h3>
               <p>
-                💡 Passionate about information systems design and building solutions that make life easier, 
-                smarter, and more organized. Currently a year 3 undergraduate in <strong>BHSc Hons 
-                (Health Information & Communication Technology)</strong> at Gampaha Wickramarachchi 
-                University of Indigenous Medicine.
+                💡 Final-year HICT undergraduate with hands-on experience building secure dashboards, 
+                authentication systems and real-time data applications using <strong>React, Node.js, 
+                Express and Supabase</strong>. Built InvenZ, a complete inventory system with role-based 
+                authentication, REST APIs and real-time stock tracking.
               </p>
             </div>
 
@@ -85,20 +85,19 @@ const About = () => {
                 <div className="box-icon"><i className="fas fa-tools"></i></div>
                 <h4>🔧 Skilled in</h4>
                 <ul>
-                  <li>System Design & Requirements Analysis</li>
-                  <li>Frontend Development (HTML, CSS, Bootstrap, JS)</li>
-                  <li>Diagrams & Documentation (UML, ERD)</li>
-                  <li>Visual Presentation & Modular Code</li>
+                  <li>Frontend: HTML5, CSS3, JS, TypeScript, React</li>
+                  <li>Backend: Node.js, Express, PHP, Java</li>
+                  <li>Databases: MySQL, Supabase, SQLite</li>
+                  <li>Tools: Git, Docker, Postman, VS Code</li>
                 </ul>
               </div>
 
               <div className="about-box highlight-box">
                 <div className="box-icon"><i className="fas fa-rocket"></i></div>
-                <h4>🚀 Recent Project</h4>
+                <h4>🚀 Featured Project</h4>
                 <p>
-                  <strong>StudentHub</strong> — A comprehensive web application designed to streamline 
-                  student academic organization: timetables 📅, assignments 📝, study resources 📚, 
-                  and school events 🎉.
+                  <strong>InvenZ</strong> — Complete inventory system with real-time dashboard, 
+                  role-based authentication, REST APIs and real-time stock tracking.
                 </p>
               </div>
 
@@ -106,8 +105,8 @@ const About = () => {
                 <div className="box-icon"><i className="fas fa-globe-asia"></i></div>
                 <h4>🌍 My Goal</h4>
                 <p>
-                  Blending academic learning with practical, real-world examples. Building a portfolio 
-                  that showcases both creativity and technical depth.
+                  Seeking a Software Developer Internship to contribute to cloud-based monitoring 
+                  and management systems and grow as a developer.
                 </p>
               </div>
 
@@ -122,19 +121,19 @@ const About = () => {
             <div className="about-stats">
               <div className="stat">
                 <h4>Projects</h4>
-                <p className="stat-number" ref={el => statRefs.current[0] = el} data-count="12">0</p>
+                <p className="stat-number" ref={el => statRefs.current[0] = el} data-count="6">0</p>
               </div>
               <div className="stat">
                 <h4>Certifications</h4>
-                <p className="stat-number" ref={el => statRefs.current[1] = el} data-count="8">0</p>
+                <p className="stat-number" ref={el => statRefs.current[1] = el} data-count="3">0</p>
               </div>
               <div className="stat">
-                <h4>Volunteer Hours</h4>
-                <p className="stat-number" ref={el => statRefs.current[2] = el} data-count="150">0</p>
+                <h4>Achievements</h4>
+                <p className="stat-number" ref={el => statRefs.current[2] = el} data-count="5">0</p>
               </div>
               <div className="stat">
                 <h4>Technologies</h4>
-                <p className="stat-number" ref={el => statRefs.current[3] = el} data-count="10">0</p>
+                <p className="stat-number" ref={el => statRefs.current[3] = el} data-count="15">0</p>
               </div>
             </div>
           </div>

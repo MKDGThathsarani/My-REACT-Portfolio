@@ -8,10 +8,10 @@ const Hero = () => {
   const [charIndex, setCharIndex] = useState(0);
 
   const texts = [
-    'Information Systems Designer',
-    'System Design & Requirements Analyst',
-    'Frontend Web Developer',
-    'Healthcare Technology Enthusiast'
+    'Aspiring Full Stack Developer',
+    'React & Node.js Enthusiast',
+    'Health Information Technology Undergraduate',
+    'Mobile App Developer'
   ];
 
   useEffect(() => {
@@ -42,18 +42,19 @@ const Hero = () => {
         <div className="hero-content">
           <div className="hero-text">
             <h4 className="hero-greeting">Hello, I'm</h4>
-            <h1 className="hero-name">M.K.D.G <span>Thathsarani</span></h1>
+            <h1 className="hero-name">M.K.D. Githmi <span>Thathsarani</span></h1>
             <h2 className="hero-title">
-              Information Systems Designer & <span className="typewriter-text">{text}</span>
+              Aspiring Full Stack Developer & <span className="typewriter-text">{text}</span>
             </h2>
             <p className="hero-description">
-              💡 Passionate about information systems design and building solutions that make life easier, 
-              smarter, and more organized. Currently a year 3 undergraduate in BHSc Hons (HICT), specializing 
-              in turning complex requirements into clear, functional, and visually engaging systems.
+              🎓 Final-year HICT undergraduate with hands-on experience building secure dashboards, 
+              authentication systems and real-time data applications using React, Node.js, Express 
+              and Supabase. Passionate about creating systems that make life easier, smarter, and 
+              more organized.
             </p>
             <div className="hero-actions">
               <a href="#contact" className="btn-primary">Get In Touch</a>
-              <a href="#resources" className="btn-secondary">View Resources</a>
+              <a href="#resources" className="btn-secondary">Download CV</a>
               <a href="#projects" className="btn-secondary">View My Work</a>
             </div>
           </div>
@@ -62,8 +63,8 @@ const Hero = () => {
               <img src={ProfileImg} alt="Profile" loading="lazy" />
             </div>
             <div className="floating-elements">
-              <div className="floating-element el1"><i className="fas fa-leaf"></i></div>
-              <div className="floating-element el2"><i className="fas fa-code"></i></div>
+              <div className="floating-element el1"><i className="fas fa-laptop-code"></i></div>
+              <div className="floating-element el2"><i className="fas fa-mobile-alt"></i></div>
               <div className="floating-element el3"><i className="fas fa-heartbeat"></i></div>
             </div>
           </div>

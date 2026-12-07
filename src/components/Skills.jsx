@@ -21,30 +21,30 @@ const Skills = () => {
 
   const skillCategories = [
     {
-      title: 'System Design & Development',
+      title: 'Frontend Development',
       icon: 'fa-laptop-code',
       skills: [
-        { name: 'System Design & Requirements Analysis', percentage: 90 },
-        { name: 'Frontend Development (HTML, CSS, Bootstrap, JS)', percentage: 85 },
-        { name: 'Diagrams & Documentation (UML, ERD)', percentage: 88 },
+        { name: 'HTML5, CSS3, JavaScript, TypeScript', percentage: 90 },
+        { name: 'React & React Native', percentage: 85 },
+        { name: 'Bootstrap, EJS, Responsive Design', percentage: 88 },
       ]
     },
     {
-      title: 'Academic & Professional',
-      icon: 'fa-graduation-cap',
+      title: 'Backend & Databases',
+      icon: 'fa-server',
       skills: [
-        { name: 'Health Information Systems', percentage: 85 },
-        { name: 'Medical Research', percentage: 80 },
-        { name: 'Communication', percentage: 95 },
+        { name: 'Node.js & Express.js', percentage: 82 },
+        { name: 'MySQL, Supabase (PostgreSQL), SQLite', percentage: 85 },
+        { name: 'REST APIs, Secure Authentication, PHP, Java', percentage: 80 },
       ]
     },
     {
-      title: 'Soft Skills',
-      icon: 'fa-users',
+      title: 'Tools & Concepts',
+      icon: 'fa-tools',
       skills: [
-        { name: 'Analytical Thinking', percentage: 90 },
-        { name: 'Problem Solving', percentage: 92 },
-        { name: 'Adaptability & Collaboration', percentage: 90 },
+        { name: 'Git, GitHub, Docker, Postman, VS Code', percentage: 88 },
+        { name: 'Real-time Dashboards, CRUD, OOP', percentage: 85 },
+        { name: 'Problem Solving & Team Collaboration', percentage: 92 },
       ]
     }
   ];
@@ -54,7 +54,7 @@ const Skills = () => {
       <div className="section-container">
         <div className="section-header">
           <h2 className="section-title">My <span>Skills</span></h2>
-          <p className="section-subtitle">Combining system design expertise with healthcare technology knowledge</p>
+          <p className="section-subtitle">Full stack development and health information technology expertise</p>
         </div>
 
         <div className="skills-container">

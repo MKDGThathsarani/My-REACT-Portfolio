@@ -1,106 +1,161 @@
+// ============================================================
+// PROJECT IMAGES — src/assets/Project_PNG/ folder eke thiyenna ona
+// ============================================================
+import InvenZ from '../assets/Project_PNG/InvenZ.jpeg';
+import ReTech from '../assets/Project_PNG/ReTech.jpeg';
+import PlantDisease from '../assets/Project_PNG/PlantDisease.jpeg';
+import Tripzy from '../assets/Project_PNG/Tripzy.jpeg';
+import SpendWise from '../assets/Project_PNG/SpendWise.jpeg';
+import TaskZen from '../assets/Project_PNG/TaskFlow.jpg';
+import Pharmacy from '../assets/Project_PNG/e_Pharmacy01.jpg';
+import SalonHadakari from '../assets/Project_PNG/SalonHadakari.jpg';
+import LibraryApp from '../assets/Project_PNG/LibraryApp.jpg';
+import StudentPortal from '../assets/Project_PNG/StudentPortal.jpg';
+import BusBooking from '../assets/Project_PNG/BusBooking.jpg';
+import MindMate from '../assets/Project_PNG/MindMate.jpg';
+import iHungry from '../assets/Project_PNG/iHungry.jpg';
 import StudentHub from '../assets/Project_PNG/Student Hub.jpeg';
-import ChargeNET from '../assets/Project_PNG/ChargeNET.jpg';
-import MindMeister from '../assets/Project_PNG/MindMeister.jpg';
-import TechBridge from '../assets/Project_PNG/TechBridge.jpg';
-import OtherBuddy from '../assets/Project_PNG/Other_Buddys.jpg'; 
-import Pharmacy from '../assets/Project_PNG/e_Pharmacy01.jpg'; 
-
-// අලුතින් එකතු කරන ලද පින්තූර (ඔබ ෆෝල්ඩරයට දාලා තියෙන නම් වලට හරියටම ගැලපුවා)
-import LibraryApp from '../assets/Project_PNG/LibraryApp.jpg'; 
-import HtmlGuide from '../assets/Project_PNG/HtmlGuide.jpg';
-import TaskFlow from '../assets/Project_PNG/TaskFlow.jpg';
-import IFriend from '../assets/Project_PNG/iFriend.jpg';
 
 export const projectsData = [
+  // ============================================================
+  // ⭐ FEATURED PROJECTS (CV eke thiyena Palamu 5ma)
+  // ============================================================
   {
     id: 1,
-    title: 'StudentHub - University Portal',
-    description: 'A comprehensive web application designed to streamline student academic organization—managing timetables 📅, assignments 📝, study resources 📚, and school events 🎉.',
-    category: 'web edu',
-    image: StudentHub,
-    tags: ['HTML/CSS', 'JavaScript', 'PHP', 'MySQL', 'System Design'],
+    title: 'InvenZ - Smart Inventory Management System',
+    description: 'Visually comprehensive inventory management dashboard to track products, suppliers, and handle orders for local businesses. Built a RESTful backend with role-based user authentication, real-time low-stock alerts, and a responsive UI.',
+    category: 'web tech',
+    image: InvenZ,
+    tags: ['React', 'Node.js', 'Express', 'MySQL', 'Firebase', 'Vite', 'REST API'],
     featured: true
   },
   {
     id: 2,
-    title: 'ChargeNET - EV Charging Solution',
-    description: 'A comprehensive platform for electric vehicle charging station management with real-time monitoring and payment integration.',
+    title: 'ReTech - Electronic Device Repair & Service Center Management',
+    description: 'Desktop application to digitize repair center workflows including customer management, device intake, and invoicing. Features spare parts allocation with automated stock deduction and transaction handling.',
     category: 'tech',
-    image: ChargeNET,
-    tags: ['JavaScript', 'React', 'Node.js', 'System Design'],
-    featured: false
+    image: ReTech,
+    tags: ['Java', 'JavaFX', 'FXML', 'CSS', 'MySQL', 'JDBC'],
+    featured: true
   },
   {
     id: 3,
-    title: 'MindMeister - Python Education',
-    description: 'A program to teach Python lessons for students preparing for Advanced Level examinations at Gampaha Anura Madhya Maha Vidyalaya.',
-    category: 'edu',
-    image: MindMeister,
-    tags: ['Python', 'Education', 'Tutoring'],
-    featured: false
+    title: 'Plant Disease Detection App',
+    description: 'Mobile application prototype using Flutter to identify plant diseases from leaf images. Trained a CNN (MobileNetV2 with Transfer Learning) on 54,000+ images across 38 disease classes and converted it to TFLite for on-device inference.',
+    category: 'health tech',
+    image: PlantDisease,
+    tags: ['Flutter', 'Python', 'TensorFlow Lite', 'MobileNetV2', 'CNN'],
+    featured: true
   },
   {
     id: 4,
-    title: 'TechBridge Classroom',
-    description: 'An initiative to bridge the gap between technology education and industry needs through workshops and field visits.',
+    title: 'Tripzy - Smart Travel Companion Mobile App',
+    description: 'Cross-platform mobile app featuring trip planning, social feeds, and guide booking. Integrated Supabase for secure authentication and real-time messaging. Presented at National ICT Awards (NBQSA 2026) and DHACK UI/UX Competition 2026.',
     category: 'tech',
-    image: TechBridge,
-    tags: ['Workshops', 'Industry Visit', 'Electronics'],
-    featured: false
+    image: Tripzy,
+    tags: ['React Native', 'Expo', 'Supabase', 'TypeScript'],
+    featured: true
   },
   {
     id: 5,
-    title: 'Other Buddy - Food Delivery Platform',
-    description: 'A responsive food delivery website featuring restaurant listings, online ordering, real-time tracking, and secure payment processing.',
-    category: 'web',
-    image: OtherBuddy,
-    tags: ['HTML/CSS', 'JavaScript', 'Responsive', 'UI/UX'],
-    featured: false
+    title: 'SpendWise - Android Expense Tracker',
+    description: 'User-friendly Android app to track daily micro-expenses and manage personal finances. Implemented dashboard summaries, expense history, and search functionalities with SQLite for local storage.',
+    category: 'tech',
+    image: SpendWise,
+    tags: ['Java', 'Android Studio', 'SQLite', 'XML', 'RecyclerView'],
+    featured: true
   },
+
+  // ============================================================
+  // WEB PROJECTS
+  // ============================================================
   {
     id: 6,
-    title: 'Pharmacy Management System',
-    description: 'An online pharmacy platform with medicine catalog, prescription management, inventory tracking, and online consultation features.',
-    category: 'web health',
-    image: Pharmacy,
-    tags: ['HTML/CSS', 'JavaScript', 'Healthcare', 'E-commerce'],
-    featured: false
-  },
-  // === අලුතින් එකතු කරන ලද Projects ===
-  {
-    id: 7,
-    title: 'Library Management System - JavaFX',
-    description: 'A complete desktop application for library management built with JavaFX, featuring book tracking, member management, and fine calculation.',
-    category: 'tech',
-    image: LibraryApp, 
-    tags: ['JavaFX', 'Java', 'Desktop App', 'OOP'],
-    featured: false
-  },
-  {
-    id: 8,
-    title: 'HTML Mastery Reference Guide',
-    description: 'An educational portfolio and reference guide covering over 80 semantic HTML tags, designed for Internet Technology learning.',
-    category: 'web edu',
-    image: HtmlGuide,
-    tags: ['HTML5', 'Bootstrap', 'Web Design'],
-    featured: false
-  },
-  {
-    id: 9,
-    title: 'TaskFlow - Smart Task Management',
-    description: 'A smart task management system to organize daily workflows, track progress, and boost productivity with a clean user interface.',
+    title: 'TaskZen - Team Task Management System',
+    description: 'Web application for team task management with role-based access (Admin, Member) and status tracking dashboards for streamlined team collaboration.',
     category: 'web',
-    image: TaskFlow,
+    image: TaskZen,
     tags: ['HTML', 'CSS', 'JavaScript'],
     featured: false
   },
   {
+    id: 7,
+    title: 'Pharmacy Management System',
+    description: 'Complete ePharmacy solution featuring a shopping cart, admin panel, and full CRUD operations for medicines, prescriptions, and inventory management.',
+    category: 'web health',
+    image: Pharmacy,
+    tags: ['PHP', 'MySQL', 'Bootstrap', 'CRUD'],
+    featured: false
+  },
+  {
+    id: 8,
+    title: 'Salon-Hadakari - Premium Beauty Salon',
+    description: 'Premium beauty salon website featuring an elegant design, online booking functionality, and service galleries for a luxury salon experience.',
+    category: 'web',
+    image: SalonHadakari,
+    tags: ['HTML', 'CSS', 'JavaScript', 'UI/UX'],
+    featured: false
+  },
+  {
+    id: 9,
+    title: 'Student Project Portal - MERN Stack',
+    description: 'Full-stack MERN application for managing final year projects, submissions, and evaluations with secure authentication and role-based access.',
+    category: 'web tech',
+    image: StudentPortal,
+    tags: ['MongoDB', 'Express', 'React', 'Node.js', 'MERN'],
+    featured: false
+  },
+  {
     id: 10,
-    title: 'iFriend Contact Organizer - CLI',
-    description: 'A CLI-based Java application designed to add, update, delete, search, and list contacts with built-in validations for phone numbers.',
+    title: 'Bus Booking System',
+    description: 'Web-based seat selection and booking system with API integration, real-time availability, and a management dashboard for operators.',
+    category: 'web',
+    image: BusBooking,
+    tags: ['JavaScript', 'HTML', 'CSS', 'API Integration'],
+    featured: false
+  },
+  {
+    id: 11,
+    title: 'StudentHub - University Portal',
+    description: 'Comprehensive web application designed to streamline student academic organization—managing timetables, assignments, study resources, and school events.',
+    category: 'web edu',
+    image: StudentHub,
+    tags: ['HTML', 'CSS', 'JavaScript', 'PHP', 'MySQL'],
+    featured: false
+  },
+
+  // ============================================================
+  // AI / HEALTH PROJECTS
+  // ============================================================
+  {
+    id: 12,
+    title: 'MindMate - AI Mental Wellness Companion',
+    description: 'AI-powered mental wellness companion designed specifically for Sri Lankan university students, offering personalized support and resources.',
+    category: 'health tech',
+    image: MindMate,
+    tags: ['JavaScript', 'AI', 'Mental Health'],
+    featured: false
+  },
+
+  // ============================================================
+  // DESKTOP / JAVA PROJECTS
+  // ============================================================
+  {
+    id: 13,
+    title: 'Library Management System - JavaFX',
+    description: 'Desktop application to manage books, members, and borrowing records using MVC architecture. Features fine calculation and transaction handling.',
     category: 'tech',
-    image: IFriend,
-    tags: ['Java', 'Data Structures', 'CLI App'],
+    image: LibraryApp,
+    tags: ['Java', 'JavaFX', 'SQLite', 'MVC'],
+    featured: false
+  },
+  {
+    id: 14,
+    title: 'iHungry - Burger Shop Management',
+    description: 'Desktop application for managing burger shop orders using MVC architecture, including order tracking, inventory management, and billing.',
+    category: 'tech',
+    image: iHungry,
+    tags: ['Java', 'JavaFX', 'MySQL', 'MVC'],
     featured: false
   }
 ];

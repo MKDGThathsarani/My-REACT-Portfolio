@@ -3,34 +3,34 @@ import React from 'react';
 const Experience = () => {
   const experiences = [
     {
-      date: '2025 - Present',
-      title: 'BHSC (Hons) Health Information & Communication Technology',
+      date: '2023 - Expected 2027',
+      title: 'BHSc (Hons) in Health Information & Communication Technology',
       institution: 'Gampaha Wickramarachchi University of Indigenous Medicine',
-      description: 'Pursuing Bachelor of Health Science (Honours) with focus on information systems design, healthcare technology, and bridging modern technology with health information management. Year 3 Undergraduate.'
+      description: 'Final-year undergraduate with focus on information systems design, healthcare technology, and full stack development.'
     },
     {
-      date: '2025',
+      date: '2026 - Expected 2027',
+      title: 'iCET Certified Developer (iCD)',
+      institution: 'iCET - Connecting Intelligence',
+      description: 'Professional certification program in full stack software development.'
+    },
+    {
+      date: '2026',
       title: 'Diploma in Web Design & Development',
       institution: 'Warlton International Campus',
-      description: 'Completed comprehensive training in web technologies, front-end development, and design principles for creating responsive and user-friendly websites.'
+      description: 'Comprehensive training in web technologies, front-end development, and design principles.'
     },
     {
-      date: '2024',
-      title: 'Monthly Internship',
+      date: 'Mar 2024 - Apr 2024',
+      title: 'IT Internship',
       institution: 'Bombuwala Sri Dharmaloka National School',
-      description: 'Conducted ICT subject teaching and gained insight into current educational methodologies and job field requirements.'
+      description: 'Taught ICT to students and managed computer lab resources. Supported teachers in preparing ICT lesson materials and maintaining lab computers.'
     },
     {
-      date: '2022',
+      date: 'Oct 2022 - Feb 2023',
       title: 'Professional Training',
-      institution: "People's Bank, Kaluthara Main Branch",
-      description: 'Completed 6-month professional training program in banking operations and customer service after A-Level examinations.'
-    },
-    {
-      date: '2022',
-      title: 'Diploma in Spoken English',
-      institution: 'British Way English Academy, Kaluthara',
-      description: 'Completed comprehensive English language course focusing on communication skills and fluency development.'
+      institution: "People's Bank, Kalutara Branch",
+      description: 'Completed training under the scheme for A/L qualified students. Gained practical exposure to banking operations, professional communication and organizational workflows.'
     }
   ];
 

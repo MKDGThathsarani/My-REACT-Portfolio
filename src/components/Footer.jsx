@@ -8,8 +8,8 @@ const Footer = () => {
         <div className="footer-content">
           <div className="footer-logo">
             <img src={LogoWhite} alt="Logo" />
-            <h3>M.K.D.G Thathsarani</h3>
-            <p>Information Systems Designer & Health Information Technology Professional</p>
+            <h3>M.K.D. Githmi Thathsarani</h3>
+            <p>Final-Year HICT Undergraduate | Aspiring Full Stack Developer</p>
           </div>
 
           <div className="footer-links">
@@ -29,8 +29,7 @@ const Footer = () => {
             <ul>
               <li><a href="/Githmi%20Thathsarani.pdf" download>Download CV</a></li>
               <li><a href="#resources">Certifications</a></li>
-              <li><a href="#resources">Blog</a></li>
-              <li><a href="#resources">Publications</a></li>
+              <li><a href="#resources">Achievements</a></li>
             </ul>
           </div>
 
@@ -54,7 +53,7 @@ const Footer = () => {
         </div>
 
         <div className="footer-bottom">
-          <p>&copy; 2025 M.K.D.G Thathsarani. All Rights Reserved.</p>
+          <p>&copy; 2025 M.K.D. Githmi Thathsarani. All Rights Reserved.</p>
           <p>Designed with <i className="fas fa-heart"></i> for the healthcare-tech community | Building systems that make a difference</p>
         </div>
       </div>

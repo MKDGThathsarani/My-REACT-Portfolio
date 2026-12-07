@@ -1,55 +1,68 @@
 import React from 'react';
 
 const Resources = () => {
-  // Certification data
   const certifications = [
-    { title: 'Diploma in Web Design & Development', issuer: 'Warlton International Campus', year: 2025, icon: 'fa-graduation-cap' },
-    { title: 'Diploma in Spoken English', issuer: 'British Way English Academy', year: 2022, icon: 'fa-language' },
-    { title: 'Web Development Fundamentals', issuer: 'Online Certification', year: 2024, icon: 'fa-code' },
-    { title: 'Health Information Systems', issuer: 'Professional Certification', year: 2023, icon: 'fa-heartbeat' },
-    { title: 'Database Management', issuer: 'SQL & NoSQL Certification', year: 2024, icon: 'fa-database' },
-    { title: 'Professional Communication', issuer: 'Leadership & Teamwork', year: 2023, icon: 'fa-users' }
+    { 
+      title: 'Microsoft Azure Fundamentals & Cloud Engineering', 
+      issuer: 'NextGen Campus', 
+      year: 2026, 
+      icon: 'fa-cloud' 
+    },
+    { 
+      title: 'Google AI Essentials', 
+      issuer: 'Coursera / Google', 
+      year: 2025, 
+      icon: 'fa-brain' 
+    },
+    { 
+      title: 'Python for Beginners', 
+      issuer: 'University of Moratuwa (CODL)', 
+      year: 2025, 
+      icon: 'fa-python' 
+    }
+  ];
+
+  const achievements = [
+    'National ICT Awards (NBQSA 2026) – Represented the university with the Tripzy mobile app.',
+    'DHACK UI/UX Competition 2026 – Participated and submitted UI design for Tripzy.',
+    'ROBOWARS 2023 – Participated in Creation of Robots Competition, Dept. of Technology, GWUIM.',
+    'Inter Faculty Netball Championship 2024 – 3rd Place (Women\'s), GWUIM.',
+    'Creative Design Workshop – Southern IRA (2023).'
   ];
 
   return (
     <section id="resources" className="resources-page">
       <div className="section-container">
-        {/* Resources Hero */}
         <div className="resources-hero">
           <div className="resources-hero-content">
             <h1 className="resources-title">My <span>Resources</span></h1>
-            <p className="resources-subtitle">Downloads, certifications, publications, and blog posts</p>
+            <p className="resources-subtitle">Certifications, achievements, and downloadable documents</p>
             <div className="resources-stats-mini">
               <div className="mini-stat">
-                <span className="mini-number">8+</span>
+                <span className="mini-number">3</span>
                 <span className="mini-label">Certifications</span>
               </div>
               <div className="mini-stat">
-                <span className="mini-number">18+</span>
-                <span className="mini-label">Publications</span>
+                <span className="mini-number">5</span>
+                <span className="mini-label">Achievements</span>
               </div>
               <div className="mini-stat">
-                <span className="mini-number">12+</span>
-                <span className="mini-label">Blog Posts</span>
+                <span className="mini-number">6</span>
+                <span className="mini-label">Projects</span>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Resources Navigation */}
         <div className="resources-nav">
           <div className="resources-nav-links">
             <a href="#certifications-section" className="resources-nav-link">
               <i className="fas fa-certificate"></i>
               <span>Certifications</span>
             </a>
-            <a href="#publications-section" className="resources-nav-link">
-              <i className="fas fa-file-alt"></i>
-              <span>Publications</span>
-            </a>
-            <a href="#blog-section" className="resources-nav-link">
-              <i className="fas fa-blog"></i>
-              <span>Blog</span>
+            <a href="#achievements-section" className="resources-nav-link">
+              <i className="fas fa-trophy"></i>
+              <span>Achievements</span>
             </a>
             <a href="#downloads-section" className="resources-nav-link">
               <i className="fas fa-download"></i>
@@ -90,8 +103,34 @@ const Resources = () => {
           </div>
         </div>
 
+        {/* Achievements */}
+        <div id="achievements-section" className="certifications" style={{ marginTop: '60px' }}>
+          <div className="section-header">
+            <h2 className="section-title">Achievements & <span>Participations</span></h2>
+            <p className="section-subtitle">Competitions, awards, and extracurricular activities</p>
+          </div>
+
+          <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+            {achievements.map((item, idx) => (
+              <div key={idx} style={{
+                background: 'var(--card-bg)',
+                padding: '20px 25px',
+                borderRadius: '12px',
+                marginBottom: '15px',
+                border: '1px solid var(--border-color)',
+                display: 'flex',
+                alignItems: 'flex-start',
+                gap: '15px'
+              }}>
+                <i className="fas fa-trophy" style={{ color: 'var(--accent-color)', fontSize: '1.2rem', marginTop: '2px' }}></i>
+                <p style={{ margin: 0, color: 'var(--text-secondary)', lineHeight: '1.6' }}>{item}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
         {/* Downloads */}
-        <div id="downloads-section" className="downloads">
+        <div id="downloads-section" className="downloads" style={{ marginTop: '60px' }}>
           <div className="section-header">
             <h2 className="section-title">Downloads & <span>Resources</span></h2>
             <p className="section-subtitle">Access my professional documents and resources</p>
