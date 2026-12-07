@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import ProfileImg from '../assets/I.jpeg';
+import ProfileImg from '../assets/I.png';
 
 const Hero = () => {
   const [text, setText] = useState('');

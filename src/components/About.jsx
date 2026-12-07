@@ -1,5 +1,5 @@
 import React, { useEffect, useRef } from 'react';
-import ProfileImg from '../assets/I.jpeg';
+import ProfileImg from '../assets/I.png';
 
 const About = () => {
   const statRefs = useRef([]);
