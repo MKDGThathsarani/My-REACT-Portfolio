@@ -8,12 +8,12 @@ import Tripzy from '../assets/Project_PNG/Tripzy.jpeg';
 import SpendWise from '../assets/Project_PNG/SpendWise.jpeg';
 import TaskZen from '../assets/Project_PNG/TaskFlow.jpg';
 import Pharmacy from '../assets/Project_PNG/e_Pharmacy01.jpg';
-import SalonHadakari from '../assets/Project_PNG/SalonHadakari.jpg';
+import SalonHadakari from '../assets/Project_PNG/SalonHadakari.jpeg';
 import LibraryApp from '../assets/Project_PNG/LibraryApp.jpg';
-import StudentPortal from '../assets/Project_PNG/StudentPortal.jpg';
-import BusBooking from '../assets/Project_PNG/BusBooking.jpg';
-import MindMate from '../assets/Project_PNG/MindMate.jpg';
-import iHungry from '../assets/Project_PNG/iHungry.jpg';
+import StudentPortal from '../assets/Project_PNG/StudentPortal.jpeg';
+import BusBooking from '../assets/Project_PNG/BusBooking.jpeg';
+import MindMate from '../assets/Project_PNG/MindMate.jpeg';
+import iHungry from '../assets/Project_PNG/iHungry.jpeg';
 import StudentHub from '../assets/Project_PNG/Student Hub.jpeg';
 
 export const projectsData = [
