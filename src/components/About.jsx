@@ -121,7 +121,7 @@ const About = () => {
             <div className="about-stats">
               <div className="stat">
                 <h4>Projects</h4>
-                <p className="stat-number" ref={el => statRefs.current[0] = el} data-count="6">0</p>
+                <p className="stat-number" ref={el => statRefs.current[0] = el} data-count="14">0</p>
               </div>
               <div className="stat">
                 <h4>Certifications</h4>
